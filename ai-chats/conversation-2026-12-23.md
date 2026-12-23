@@ -54,3 +54,24 @@ data and were corrected in `index.html`:
 
 The README also listed an `ai-chats/` folder before it existed; this export
 is that folder.
+
+---
+
+## Later the same day / early 24 December 2026
+
+- Bhanu approved making the page live: public GitHub repo
+  https://github.com/Bhanuraghav1084/filesure-company-story and live page
+  https://bhanuraghav1084.github.io/filesure-company-story/ were created.
+- Golu explained the project to Bhanu in simple Hindi: the made-up company,
+  the hidden data problems, and what the page shows.
+- Golu gave Bhanu an easy-English video script section by section, plus
+  code explanation by line ranges (CSS, header, story, search, data
+  problems, cleaned data lines 159-169, chart code 187-208, search
+  function 214-230).
+- Bhanu recorded a demo Loom video and asked what to change. Feedback:
+  say "FileSure" not "Sure File", smaller face circle, start on the page,
+  show the code, add design-decision and AI-mistake sections, proper close.
+- Bhanu re-recorded the final video himself:
+  https://www.loom.com/share/57ce948530b44abc882ad46b284103ff
+  Face, screen and voice are present throughout (verified at multiple
+  timestamps). Bhanu decided this is the final video.
